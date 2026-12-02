@@ -1,0 +1,7 @@
+{
+  "name": "wren-stats-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Unofficial Wren Evans YouTube & Spotify music statistics dashboard"
+}
